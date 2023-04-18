@@ -2,7 +2,7 @@
 
 |Sl No|Required Components|Mechanism|Link|
 |-----|-------------------|---------|----|
-||**ELECTRICAL**|||
+||**ELECTRICAL**||https://youtu.be/I6z26LVu5y0|
 |1|Aurdino board|||
 |2|Stepper motor|||
 |3|Gyroscope|||
