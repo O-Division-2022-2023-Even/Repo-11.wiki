@@ -1,0 +1,20 @@
+# 3.Table of Components Required
+
+|Sl No|Required Components|Mechanism|Link|
+|-----|-------------------|---------|----|
+||**ELECTRICAL**|||
+|1|Aurdino board|||
+|2|Stepper motor|||
+|3|Gyroscope|||
+|4|Battery|||
+|5|Motor driver|||
+|6|Smart phone app|||
+|7|Bluetooth module|||
+|8|DC Motor|||
+|9|Jumper wires|||
+|10|USB cable|||
+|11|Sensors|||
+||**MECHANICAL**|||
+|13|Chassis|||
+|14|Wheels|||
+
