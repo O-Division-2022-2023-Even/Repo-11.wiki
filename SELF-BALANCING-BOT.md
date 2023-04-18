@@ -3,7 +3,7 @@ The gyroscope used in this case is MPU6050. As the angle of the robot changes, t
 This robot can be used in various industries like automated production processes, Military applications, etc.
 
 
-# Information Collected by Various Sources 
+# Gathering Pertinent information  
 |SL.No|Electrical Components|Mechanical Components|Mechanism|Links                              |
 |-----|---------------------|---------------------|---------|-----------------------------------|
 |1|Stepper/DC motors,Aurdino,battery|Wheels,Acrylic sheets,Shaft|Self-balancing robots use a “closed-loop feedback control” system; this means that real-time data from motion sensors are used to control the motors and quickly compensate for any tilting motion in order to keep the robot upright.|https://youtu.be/8isSQfe7Qa0|
