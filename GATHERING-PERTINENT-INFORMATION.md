@@ -7,7 +7,7 @@
 |2|Stepper motor|||
 |3|Gyroscope|||
 |4|Battery|||
-|5|Motor driver|||
+|5|Motor driver(A4988)|||
 |6|Smart phone app|||
 |7|Bluetooth module|||
 |8|DC Motor|||
