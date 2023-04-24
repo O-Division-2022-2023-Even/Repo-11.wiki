@@ -2,7 +2,6 @@
 
 |Sl No|Required Components(ELECTRICAL)|MECHANICAL|Mechanism|Link|
 |-----|-------------------------------|----------|---------|----|
-||**ELECTRICAL**||https://youtu.be/I6z26LVu5y0|
 |1|Aurdino board|Chassis||https://youtu.be/1ZOcImb_Qgs|
 |2|Stepper motor|Wheels||https://youtu.be/70Nt1Jf7mlA|
 |3|Gyroscope|Angle brackets||https://youtu.be/K2erYf9mqpE|
