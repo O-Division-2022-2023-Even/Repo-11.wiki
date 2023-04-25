@@ -19,6 +19,11 @@ Sl No | Functions from User Perspective | Functions from Designer perspective
 
 
 
+## 4.3 FUNCTION TREE
+![image](https://user-images.githubusercontent.com/130438666/234264568-b142b39b-2e96-47ce-bbf0-260e407d3c4a.png)
+
+
+
 
 ## 4.2 MORPHOLOGICAL CHART
 <html>
@@ -41,8 +46,13 @@ Serial No. | Functions | Means 1 | Means 2 | Means 3 | Means 4
 
 
 
-## 4.3 FUNCTION TREE
-![image](https://user-images.githubusercontent.com/130438666/234264346-919e653b-4ae5-4820-aa53-4ebf50845f70.png)
+
+
+
+
+
+
+
 
 
 
