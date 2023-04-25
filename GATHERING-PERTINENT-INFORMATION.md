@@ -1,6 +1,6 @@
 # 3.Table of Components Required
 
-|Sl No|Required Components(ELECTRICAL)|MECHANICAL|Mechanism|Link|
+|Sl No|ELECTRICAL|MECHANICAL|Mechanism|Link|
 |-----|-------------------------------|----------|---------|----|
 |1|Aurdino board|Chassis||https://youtu.be/1ZOcImb_Qgs|
 |2|Stepper motor|Wheels||https://youtu.be/70Nt1Jf7mlA|
