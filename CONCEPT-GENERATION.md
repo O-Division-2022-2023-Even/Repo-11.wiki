@@ -42,3 +42,7 @@ Serial No. | Functions | Means 1 | Means 2 | Means 3 | Means 4
 
 
 ## 4.3 FUNCTION TREE
+![image](https://user-images.githubusercontent.com/130438666/234264346-919e653b-4ae5-4820-aa53-4ebf50845f70.png)
+
+
+
