@@ -16,3 +16,21 @@ Sl No | Functions from User Perspective | Functions from Designer perspective
 <!--EndFragment-->
 </body>
 </html>
+
+
+## 4.2 MORPHOLOGICAL CHART
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+Serial No. | Functions | Means 1 | Means 2 | Means 3 | Means 4
+-- | -- | -- | -- | -- | --
+1 | Sensing Obstacle | Ultrasonic sensor | Proximity sensor | Infrared Sensor | MPU6050
+2 | Movement | Stepper motor | DC motor | Servo motor | Capper
+3 | Indication | Buzzer | LCD screen Display | LED | Speaker
+4 | Balancing Itself | Wheels | Balancing Controller | Gyroscope |  
+5 | Controlling | By Bluetooth | By WiFi | By Remote | App
+
+<!--EndFragment-->
+</body>
+</html>
