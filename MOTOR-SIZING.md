@@ -1,4 +1,4 @@
-## Motor sizing
+
 ### 1.Aluminium rods
 * Volume of Al rod=3.14*0.6*0.6*13=14.7 ^3 cm^3.
 * Volume of 4 Al rods=4*14.7 cm^3=58.8cm^3. 
